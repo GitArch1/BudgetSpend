@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- b/s mark, Inter Tight ExtraBold outlines (fontTools, scratch tools/glyphs.py, width 36); slash blends clay coral into sunset tangerine.
+     Cropped to the mark: 36 x 23 units. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="36dp" android:height="23dp" android:viewportWidth="36" android:viewportHeight="23">
+    <group android:translateX="-14" android:translateY="-20.5">
+        <path android:fillColor="#F5F5F7" android:pathData="M22.69 40.79Q21.61 40.79 20.81 40.43Q20.02 40.07 19.48 39.49Q18.95 38.91 18.67 38.25H18.51V40.58H14V21.44H18.57V28.69H18.67Q18.94 28.03 19.46 27.42Q19.98 26.81 20.79 26.42Q21.59 26.04 22.73 26.04Q24.23 26.04 25.53 26.83Q26.82 27.61 27.63 29.25Q28.43 30.88 28.43 33.42Q28.43 35.86 27.66 37.5Q26.89 39.14 25.59 39.96Q24.28 40.79 22.69 40.79ZM21.11 37.23Q21.96 37.23 22.54 36.76Q23.12 36.28 23.43 35.42Q23.73 34.56 23.73 33.41Q23.73 32.26 23.43 31.4Q23.13 30.55 22.55 30.07Q21.97 29.6 21.11 29.6Q20.28 29.6 19.68 30.06Q19.09 30.53 18.78 31.38Q18.46 32.24 18.46 33.41Q18.46 34.57 18.78 35.42Q19.09 36.28 19.69 36.75Q20.28 37.23 21.11 37.23Z M49.64 30.61 45.46 30.72Q45.36 30.04 44.77 29.61Q44.17 29.17 43.28 29.17Q42.48 29.17 41.94 29.49Q41.39 29.8 41.39 30.34Q41.39 30.76 41.73 31.09Q42.07 31.41 42.97 31.58L45.74 32.1Q47.89 32.5 48.94 33.45Q50 34.41 50 35.98Q50 37.46 49.14 38.55Q48.28 39.65 46.78 40.25Q45.28 40.85 43.35 40.85Q40.28 40.85 38.51 39.58Q36.74 38.32 36.48 36.19L40.99 36.09Q41.14 36.87 41.77 37.28Q42.4 37.68 43.37 37.68Q44.25 37.68 44.8 37.36Q45.35 37.03 45.35 36.5Q45.35 35.59 43.61 35.25L41.1 34.76Q38.96 34.35 37.9 33.31Q36.84 32.26 36.84 30.61Q36.84 29.17 37.62 28.15Q38.4 27.13 39.82 26.58Q41.25 26.04 43.2 26.04Q46.11 26.04 47.79 27.26Q49.47 28.48 49.64 30.61Z" />
+        <path android:pathData="M37.53 20.54 31.37 43.46H27.47L33.63 20.54Z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="33.6" android:startY="20.5" android:endX="31.4" android:endY="43.5"
+                    android:startColor="#D97757" android:endColor="#FF7A45" />
+            </aapt:attr>
+        </path>
+    </group>
+</vector>
